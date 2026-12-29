@@ -3,4 +3,4 @@ The traditional snake game using vanilla JavaScript
 
 
 ## Demo
-[Link to live demo](https://harshitverma-1701.github.io/snake-game/)
+[Link to live demo](https://kakasays.github.io/snake-game/)
